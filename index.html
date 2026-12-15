@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midlane — Live band, Sri Lanka</title>
+  <meta name="description" content="Midlane is a Sri Lankan live band. Hear the debut album Mada Mawatha, play the pads, watch the live reels and book the band for concerts, corporate and private events.">
+  <meta property="og:title" content="Midlane — Live band, Sri Lanka">
+  <meta property="og:description" content="Debut album Mada Mawatha. Play the pads, watch the live reels and book the band.">
+  <meta property="og:image" content="https://midlane-portfolio.vercel.app/assets/img/singer-smoke.jpg">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="icon" href="favicon.ico?v=1" sizes="48x48">
+  <link rel="icon" href="assets/favicon.svg?v=1" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body class="loading">
+
+  <!-- loading screen: amp warming up -->
+  <div id="loader" aria-hidden="true">
+    <div class="load-ui">
+      <div class="eq" id="eq"></div>
+      <p class="brand-line">MIDLANE</p>
+      <p class="load-line"><span id="loadWord">Plugging in</span> <b id="loadPct">0</b>%</p>
+    </div>
+  </div>
+
+  <header class="top">
+    <a class="brand" href="#home" aria-label="Midlane, home">MIDLANE</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#album">Album</a>
+      <a href="#pads">Play</a>
+      <a href="#live">Live</a>
+      <a href="#gigs">Gigs</a>
+      <a href="#photos">Photos</a>
+      <a class="nav-cta" href="#book">Book the band</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero" aria-label="Midlane">
+      <div class="hero-slides" id="heroSlides" aria-hidden="true"></div>
+      <div class="hero-flash" id="heroFlash" aria-hidden="true"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-text">
+        <p class="eyebrow">Live band · Sri Lanka</p>
+        <h1 id="heroTitle">MIDLANE</h1>
+        <p class="tag">Debut album <b>Mada Mawatha</b> is out now.</p>
+        <div class="cta">
+          <a class="btn" href="#book">Book the band</a>
+          <a class="btn ghost" href="#pads">Play the pads</a>
+        </div>
+      </div>
+      <p class="credit" id="heroCredit">Live at Ultimate Band Show 2026</p>
+      <a class="scroll" href="#album" aria-label="Scroll down">▾</a>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-run" id="marquee">
+      <span>Mada Mawatha</span><i>●</i><span>Ultimate Band Show 2026</span><i>●</i><span>Live music</span><i>●</i><span>Rock &amp; roll</span><i>●</i><span>Concerts · Corporate · Private</span><i>●</i>
+    </div></div>
+
+    <section id="album" class="album wrap">
+      <div class="album-grid">
+        <div>
+          <p class="eyebrow reveal">The debut album</p>
+          <h2 class="title reveal">MADA <span>MAWATHA</span></h2>
+          <p class="sub reveal">Midlane's first album. Watch two of its songs played live, then listen to the whole thing.</p>
+          <a class="btn reveal" id="albumLink" href="https://bonfire.vyd.co/MadaMawatha" target="_blank" rel="noopener">Listen to Mada Mawatha</a>
+        </div>
+        <ul class="tracks reveal" id="tracks"></ul>
+      </div>
+    </section>
+
+    <section id="pads" class="pads">
+      <div class="wrap">
+        <p class="eyebrow reveal">Soundcheck</p>
+        <h2 class="title reveal">Play the <span>pads</span></h2>
+        <p class="sub reveal">Tap the pads or use the keys <b>Q W E R / A S D F</b>. Hit <b>Record</b>, play a few seconds, and it loops.</p>
+        <div class="rig reveal">
+          <div class="stage-lights" id="stageLights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="pad-grid" id="padGrid"></div>
+          <div class="rig-ctl">
+            <button type="button" class="btn" id="recBtn">● Record</button>
+            <button type="button" class="btn ghost" id="stopBtn" disabled>Stop loop</button>
+            <label class="vol">Volume <input type="range" id="vol" min="0" max="100" value="70" aria-label="Volume"></label>
+            <p class="rec-note" id="recNote" role="status">Sound is made right here in your browser.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="live" class="live wrap">
+      <p class="eyebrow reveal">Live</p>
+      <h2 class="title reveal">Seen <span>on stage</span></h2>
+      <div class="reel-row" id="reelRow"></div>
+    </section>
+
+    <section id="gigs" class="gigs wrap">
+      <p class="eyebrow reveal">On the road</p>
+      <h2 class="title reveal">Catch the <span>band</span></h2>
+      <ul class="gig-list" id="gigList"></ul>
+      <p class="fine reveal">Dates and times are from the organisers' announcements. Tickets come from the organisers only.</p>
+    </section>
+
+    <section id="photos" class="photos">
+      <div class="wrap">
+        <p class="eyebrow reveal">Photos</p>
+        <h2 class="title reveal">Lights, smoke, <span>noise</span></h2>
+        <p class="sub reveal">Hover to bring the colour back. Tap any photo to see it big.</p>
+      </div>
+      <div class="wall" id="wall"></div>
+    </section>
+
+    <section id="book" class="book">
+      <div class="wrap">
+        <p class="eyebrow reveal">Bookings</p>
+        <h2 class="title reveal">Book <span>Midlane</span></h2>
+        <p class="sub reveal">Tell us about your event. We'll prepare a message that opens in WhatsApp for you to send to the right booking line.</p>
+        <form class="book-form reveal" id="bookForm" novalidate>
+          <fieldset>
+            <legend>What kind of event?</legend>
+            <div class="chips" id="bType" role="radiogroup" aria-label="Event type">
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Concert / Corporate event" data-n="94760000991" data-show="+94 76 000 0991">Concert &amp; corporate</button>
+              <button type="button" class="chip" role="radio" aria-checked="false" data-v="Private event" data-n="94777700991" data-show="+94 77 770 0991">Private event</button>
+            </div>
+          </fieldset>
+          <div class="grid2">
+            <label>Your name<input type="text" id="bName" autocomplete="name" placeholder="e.g. Kasun" required></label>
+            <label>Event date<input type="date" id="bDate" required></label>
+          </div>
+          <div class="grid2">
+            <label>City / venue<input type="text" id="bPlace" placeholder="e.g. Colombo, hotel name" required></label>
+            <label>Anything else (optional)<input type="text" id="bNote" placeholder="Crowd size, timing, ideas…"></label>
+          </div>
+          <p class="error" id="bErr" role="alert" hidden></p>
+          <div class="book-actions">
+            <button type="submit" class="btn wa">Send on WhatsApp</button>
+            <a class="btn ghost" id="bCall" href="#book" aria-disabled="true">Call the booking line</a>
+          </div>
+          <p class="fine" id="bFine">Choose an event type to see the booking number. Nothing is stored on this website, your message opens in WhatsApp and you press send.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="follow">
+      <p class="big">STAY LOUD</p>
+      <a class="btn" href="https://www.instagram.com/midlanesl/" target="_blank" rel="noopener">Follow @midlanesl</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Midlane · Sri Lanka</p>
+    <p>A concept website by SYNCODE. Photos and videos belong to Midlane and the credited photographers.</p>
+  </footer>
+
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Viewer">
+    <button class="close" data-close aria-label="Close">×</button>
+    <button class="nav-btn prev" id="mPrev" aria-label="Previous">‹</button>
+    <div class="modal-box" id="modalBox"></div>
+    <button class="nav-btn next" id="mNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
