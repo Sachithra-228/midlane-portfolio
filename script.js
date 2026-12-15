@@ -142,6 +142,7 @@
     const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dur);
     env(g, t, .004, dur, peak); o.connect(g); g.connect(master); o.start(t); o.stop(t + dur + .05);
   }
+  // Each pad: a name, the keyboard key, a light colour and a tiny synth recipe. Add a pad here and it appears in the grid.
   const pads = [
     { name: 'Kick', key: 'q', color: '#e5202f', play: t => { osc(t, 'sine', 150, 42, .35, 1); noise(t, .02, 'lowpass', 900, .3); } },
     { name: 'Snare', key: 'w', color: '#ff7a45', play: t => { noise(t, .2, 'highpass', 1800, .8); osc(t, 'triangle', 220, 140, .12, .5); } },
